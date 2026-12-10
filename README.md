@@ -1,5 +1,5 @@
 # TaskBoard
-
+Built while learning GitHub.
 A tiny task-tracking API built with Flask. It is the practice project for learning every GitHub feature, one phase at a time.
 
 ## Run it
